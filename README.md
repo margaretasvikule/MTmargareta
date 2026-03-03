@@ -5,11 +5,22 @@
   </head>
   <body>
     <a-scene>
-      <a-box position="-1 0.5 -3" rotation="0 45 0" color="#4CC3D9"></a-box>
-      <a-sphere position="0 1.25 -5" radius="1.25" color="#EF2D5E"></a-sphere>
-      <a-cylinder position="1 0.75 -3" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>
-      <a-plane position="0 0 -4" rotation="-90 0 0" width="4" height="4" color="#7BC8A4"></a-plane>
+      
+      <a-assets>
+        <!-- Ievieto savu obj faila ceļu šeit -->
+        <a-asset-item id="objekti" src="MTMARGO.obj"></a-asset-item>
+      </a-assets>
+
+      <!-- Tavs OBJ modelis -->
+      <a-entity 
+        obj-model="obj: #model"
+        position="0 0 -4"
+        scale="1 1 1"
+        rotation="0 0 0">
+      </a-entity>
+
       <a-sky color="#ECECEC"></a-sky>
+
     </a-scene>
   </body>
-</html>
+</html> 
